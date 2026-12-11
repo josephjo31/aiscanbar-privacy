@@ -1,0 +1,1 @@
+# aiscanbar-privacy
